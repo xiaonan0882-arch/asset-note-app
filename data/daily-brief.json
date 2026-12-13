@@ -1,8 +1,228 @@
 {
-  "asOf": "2026-11-30T08:14:55.756183+00:00",
+  "asOf": "2026-11-30T21:28:39.731137+00:00",
   "title": "每日市场研究",
   "freshnessRule": "仅展示最近36小时的新闻；来源及发布时间以原文为准。",
   "items": [
+    {
+      "theme": "科技",
+      "region": "全球",
+      "title": "华为任正非专访：昇腾算力不到英伟达4%，一年研发投入超270亿美元 - 手机新浪网",
+      "summary": "",
+      "why": "",
+      "source": "手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOczJoRzNvMlk5REdNeEVGNEVfdmJxS0hrMUhZUFZ6ZUIxYVN1MlpEYTE5SEh5MjlTNGVnVXFMRXJKaHdBNXFqTFJ0ZVVFbU1OaVQwdlN0c01UbFRtZDktbnFoSkQ5VDBnam9UR3J2ZUp3WHVKcUxEbnEyZzh0Rk16dWhucFlocjZraS1heWtB?oc=5",
+      "publishedAt": "2026-11-30T19:38:04+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "大宗商品",
+      "region": "全球",
+      "title": "【早报】美联储10月加息概率，大幅回落；原油、黄金双双上涨；美光科技，Q4营收利润双超预期 - 财联社",
+      "summary": "",
+      "why": "",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE50UXFMemlOeldjQ2xIejNOUXN2MnlhUl9oaklqc0huZ2hUY0h2S0VPb1RpUEsyRldiVzVJQmRhU184eElKRWRkZA?oc=5",
+      "publishedAt": "2026-11-30T18:59:41+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "全球",
+      "region": "全球",
+      "title": "美联储褐皮书释放复杂信号：通胀难降、消费分化，AI投资仍火热 - 财联社",
+      "summary": "",
+      "why": "",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01UmFCXzRyRWJnbWRvb0tXOEFQT2t2cXJBYTlTR2RGeWJCYXJsUEVYTExmOWJVRDJKeXpzS3lvckloT1BILWlPNQ?oc=5",
+      "publishedAt": "2026-11-30T18:27:55+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "科技",
+      "region": "全球",
+      "title": "英伟达设首席合规官 要求非美云客户装监测软件 - www.itsdw.cn",
+      "summary": "",
+      "why": "",
+      "source": "www.itsdw.cn",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xYmdKek56WFRKd0tIYU95d0FNaERrQlNoWk5FSUxYX3NwdTZ0Z0dMbkhPU2x0SDA3MEFMdnVvenlnd0JGY0k5ejlQUUE?oc=5",
+      "publishedAt": "2026-11-30T18:23:32+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "全球",
+      "region": "全球",
+      "title": "黄金冲破3700美元后急速跳水！美联储加息概率高达99.6% 本周非农恐引爆新一轮行情 - FX168财经",
+      "summary": "",
+      "why": "",
+      "source": "FX168财经",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80RXo0VF9kYks0WTVJRGJQaGl1X2V1S1NyN0NfVXJSZGZlTnoxUFRqdkZMTkJ6X2N6aTVBV2ZrX251R25KY0RrUVFJaVFBZnIyT1F2ZG9JMjJQVmNmMlZlY3M2OFNZN1F5SnFzaw?oc=5",
+      "publishedAt": "2026-11-30T16:17:38+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "科技",
+      "region": "全球",
+      "title": "大摩调整半导体板块投资策略 博通(AVGO.US)取代英伟达(NVDA.US)成为首选股 目标价505美元暗示逾61%上涨空间 - 英为财情 Investing.com",
+      "summary": "",
+      "why": "",
+      "source": "英为财情 Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PcWVEWHZrMVRscE9kdVY3dHdqaDltNU9jdjhoSklNRTZDYS1OazJ5MmZOb1NWYjVqZUFtazVTcWZDdlN3bDdka3NOdUVDOFdsSEw2SDRJVzJMM2RXWl9SM3hRdHhjMGR3ZVFJcFRsb1U?oc=5",
+      "publishedAt": "2026-11-30T15:46:00+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "全球",
+      "region": "全球",
+      "title": "调查：逾八成经济学家预计美联储本周加息 明年3月底前有望再出手！ - 财联社",
+      "summary": "",
+      "why": "",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PRXFTMjJMVXpldlgzeFVJNXdiMVlrdGJENjdxXzhwQm1HdHFVd2poeEIyekN5a1NpQy1Xb0dFZnRDRjc3MWRrQQ?oc=5",
+      "publishedAt": "2026-11-30T14:20:59+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "大宗商品",
+      "region": "全球",
+      "title": "推迟评估、维持配额不变：OPEC+的两难，藏在地缘说辞之下_国际原油市场 - 黄金网",
+      "summary": "",
+      "why": "",
+      "source": "黄金网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DVE1YT2ZURFFRTGRNZW5EQ2RVSjFBOWdWV0xkaEdoN3hXMk1OaG1lOGZnemd3TFI1XzQxVEhHRkRtMU13TkpNSjdseF9LeUptdHJITXNVendpTXRPaTNPVUFfbzdEREJwbWVuWA?oc=5",
+      "publishedAt": "2026-11-30T14:09:04+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "大宗商品",
+      "region": "全球",
+      "title": "ATFX 技术前瞻：强势美元下，黄金、原油、EURUSD，日线趋势均偏 - 新浪财经",
+      "summary": "",
+      "why": "",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVk1Mb3YtRzhOa25kN0Y5RUk5cUN1VU9DM2U0cU12VlEwSThzaG1IREc0c2VVNkpna2pRdnQwckZBbFZfbkVfWGEzY091bXlwbkRlNkFXaFAwcDM4US1fTFlfWWtvNEVDaS1GdnZjZ05hbTU0SnNaQmlZUkFEVzZHTFJkMmNCT1pxYk1R?oc=5",
+      "publishedAt": "2026-11-30T13:54:33+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "科技",
+      "region": "全球",
+      "title": "存储芯片大涨领跑半导体板块；英伟达小幅回落 - Moomoo",
+      "summary": "",
+      "why": "",
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGVMQjhkNFVDMkdqaGVpRHlhUHBMNE40U1Nieks4NGk4VElmMVFIMHF2UE5ReklDNlB5T1NBX2Zjc0Y2cHJBN3l6dVN3UmdXb0VIaTJMTUNzd2FHVktqN1hOSTkteUdLeEhEMW5uMlVQVUg0eWFYYThZNkdJVE5aUTBIU1Y0NHVKaDdkYzFOVjM4TUxLSFhIVlg0a3Y?oc=5",
+      "publishedAt": "2026-11-30T13:36:33+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "大宗商品",
+      "region": "全球",
+      "title": "11月30日美市更新支撑阻力：18品种支撑阻力(金银铂钯原油天然气铜及十大货币对) - 同花顺",
+      "summary": "",
+      "why": "",
+      "source": "同花顺",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PbVBhcmxYVGJjZXJQWl85cDlhOTJGMDNFZlc2Y0pwZVdFa2hkOTVMd0V5Xzd1d3BtN0hoWXBNM3F2S1JPQWNuXzJJbmVyZ0lMYVlPZmJXTXVlRzkwbnc?oc=5",
+      "publishedAt": "2026-11-30T13:22:14+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "全球",
+      "region": "全球",
+      "title": "非农强劲叠加鹰派表态 瑞银预计美联储年内加息两次 - 财联社",
+      "summary": "",
+      "why": "",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nVWhydzlXRzhxSDJ3dFNUMlg4b25RVERkcGJiS3Z4NHlRX05ZQWNHOU4yRF9iMGM3ek4xZGtIR0lxREpPNDl6dw?oc=5",
+      "publishedAt": "2026-11-30T13:19:12+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "宏观",
+      "region": "中国",
+      "title": "南方财经全媒体集团 - 南方财经",
+      "summary": "",
+      "why": "",
+      "source": "南方财经",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lazNma1pLdDI5OTFkcHp4eDY0ZkRUSlB2YW5qMlQzVEFaMmEtOThLRElrV2xUeDJQOGNRX1F2R0NOZUsyS1F4LXNPQlBTR0Jxd2FYX01VaGcwWDB1ZGJ2bi1YTktHT0VFd1E?oc=5",
+      "publishedAt": "2026-11-30T13:01:47+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "全球",
+      "region": "全球",
+      "title": "关税与能源通胀难解，辜朝明：美联储加息路径或“更慢但更长” - 手机新浪网",
+      "summary": "",
+      "why": "",
+      "source": "手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3dmVwdXB4YkprbmNfeE00RGNnNTZUWk5PZ2RsV2sydkNrZmRCMHJSMXVFdmlycXpUc1JjS0xDVDVqZl9oR2dQQ2VxUEZaMXhVaFVtbnAtN3RDWTh1WmlVWndOZWZvQ29oQ2lucE1IdHhUZw?oc=5",
+      "publishedAt": "2026-11-30T12:38:16+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "宏观",
+      "region": "中国",
+      "title": "汇丰：亚洲增长高度依赖AI硬件，滞后效应待观察 - 新浪财经",
+      "summary": "",
+      "why": "",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43SW84QlFJUUZoTjRBV2s2U2ZyWnRuZkR1SVMwTEhwNXZuU1BObTBnbjNkNkJmMFR4ckpnM0NJVmVHb1g5WklwV2FNdzA5TGZvZ3JTUlI3Y2NsbG1pSGZkTVFQbTFnVklUZjNkMHJuRmVyVTUwZHYxbg?oc=5",
+      "publishedAt": "2026-11-30T11:48:25+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "科技",
+      "region": "全球",
+      "title": "4.3亿元！上海公司采购5000张英伟达GPU - ByDrug",
+      "summary": "",
+      "why": "",
+      "source": "ByDrug",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ieWhUTldGaXhjWXdnNXJWd0tqV2xwNVFjemhDNHZKSlYwOXR3allBcHAtekVBQ1gyWDd4WnJTTC1KVXJMTnAxbkN3di1QOXpyVHZma3JVUFhxbmkxTjg0bG45bkQ2UXRsWEhUU3NBbVN0TlQ3cjBHVGVidkJWQQ?oc=5",
+      "publishedAt": "2026-11-30T10:30:00+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "全球",
+      "region": "全球",
+      "title": "黄金反弹陷入停滞？交易员目光转向美国关键经济数据与FOMC利率决议 - 同花顺财经",
+      "summary": "",
+      "why": "",
+      "source": "同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XSkpLVWU4Y3o4R1NWTHNxMVNmNmZRNk9MVXlDeGZxNzhOSjdkekdEZmxCd2hOQkZuX3pFVXZmeVV0RW5xbENzMTR6ZmN1REFTY3BOLTB4ZEl6MU9XTElHZXBB?oc=5",
+      "publishedAt": "2026-11-30T10:29:29+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "中国消费",
+      "region": "中国",
+      "title": "虎嗅FM节分享丨2026消费观察，8个零售「非共识」 - ThePaper.cn",
+      "summary": "",
+      "why": "",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43OFh1SF8wRWRiMmJGX1lmLXBLR2pPN29KeVBfa3NwdHhGcXVUMjZYaDg2QjdJZjBVMHVUXzJwN3h6a25lTk4zZ2Voc0xtN0ZvcF9waFZ3dVJORFRhMk1fSg?oc=5",
+      "publishedAt": "2026-11-30T09:10:09+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "大宗商品",
+      "region": "全球",
+      "title": "智昇黄金原油分析：货币溢价累积 配置再度强化 - 新浪财经",
+      "summary": "",
+      "why": "",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zSUlMTUlFck5kLUswT0JObmVFLS1KVDRMMVRGQ1pSQ0JLSnJUdVhQek9xVG9iOXg2MkRfc04wUEk2VjhZMFNvVVd4b01YSVdRc3VnczN6MUNaS05SdUxOMzBUdnJXODd0V0JBcVZQMA?oc=5",
+      "publishedAt": "2026-11-30T08:58:01+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "宏观",
+      "region": "中国",
+      "title": "美联储集体放鹰，加拿大数据窗口期来临，加元为什么还是涨不动？_期市动态 - 中金在线",
+      "summary": "",
+      "why": "",
+      "source": "中金在线",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rRHBueWhQV18tTUt4dGx0czJWRV8xWlp5b3hKcDY0RU13SWRraGQwc0xzb1g4bElMOVVHOHBMVlBJUjM5eW4xdER3Nmotbmdya1dmZVZiVDRiSi1pVkxQbHIzeHIzSGpxVGZQSHh3?oc=5",
+      "publishedAt": "2026-11-30T08:54:02+00:00",
+      "freshness": "recent"
+    },
     {
       "theme": "中国消费",
       "region": "中国",
@@ -15,69 +235,25 @@
       "freshness": "recent"
     },
     {
-      "theme": "大宗商品",
+      "theme": "科技",
       "region": "全球",
-      "title": "油轮接连遇袭！OPEC+吵不出结果，原油这波反弹能走多远？_国际原油市场 - 黄金网",
+      "title": "黄仁勋回归与英伟达的博弈 - Sohu",
       "summary": "",
       "why": "",
-      "source": "黄金网",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2SjJsMmhEOE55bFRmYzl2YnhYSFRUZVhLY0pSNUJDYXYyRVo4aUpBUTEyaE8wa1Z5dG1fX1N2LXFiWHdRaFpFcm9JNDE4U3dTZktxVjUzbWJwLU9BLUZ4cGhueTZRT2FDMDI2Vg?oc=5",
-      "publishedAt": "2026-11-30T07:52:06+00:00",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPemhGTkV5YzlNMzREWW1FVkN5ZE5TVF9welhjdEFPOF91ZzF0RkxEYVNLZHNWeThCTTk4WG9Db1FtNkIta0xlaUs2RENkWHMwQ2kzTTI4RHRhVzZMTzNQc0lual9hcVduWDRzNlcyZlozamxDRFQ3U0ZMcTVXQjhYV0VhTlFTYzVqY3JB?oc=5",
+      "publishedAt": "2026-11-30T07:44:08+00:00",
       "freshness": "recent"
     },
     {
       "theme": "宏观",
       "region": "中国",
-      "title": "消息人士：中国多家银行将下调同业活期存款利率 - 联合早报",
+      "title": "中国多家银行据报将下调同业活期存款利率 - 联合早报",
       "summary": "",
       "why": "",
       "source": "联合早报",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzT1RwS1UzaTZacWt0YWswb3VMOWdwVnI1bGV3MTRvRnZGNmhvaHhsYXRIWVdod0JSdkM0T2FMOEJLbUNtbnRpTWhIUlg5ektBWXdPQ0Zsem1jeGo0cktmaWozOGpKLWVCYWF3?oc=5",
       "publishedAt": "2026-11-30T07:42:53+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "科技",
-      "region": "全球",
-      "title": "费半单周反弹逾9%，亚洲半导体接力狂飙! 从年末买盘回补到万亿美元算力投资，2027年AI继续主导全球牛市? - 英为财情 Investing.com",
-      "summary": "",
-      "why": "",
-      "source": "英为财情 Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yLVlrNjdWYkdJUGN6Q2puSmJ2cTNza0xJNEI0QWxVa3Vwa3ZNNjAtLXlwSGJvNTlkWGtYOXQtMHBobGE1bkp6T3RuVVNTMFdmWktCcnlaYnh6NjFuZkRQMExmbE1SUWJZdTJFNkVoTlY?oc=5",
-      "publishedAt": "2026-11-30T07:20:00+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "全球",
-      "region": "全球",
-      "title": "美联储褐皮书释放复杂信号：通胀难降、消费分化，AI投资仍火热 - 财联社",
-      "summary": "",
-      "why": "",
-      "source": "财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01UmFCXzRyRWJnbWRvb0tXOEFQT2t2cXJBYTlTR2RGeWJCYXJsUEVYTExmOWJVRDJKeXpzS3lvckloT1BILWlPNQ?oc=5",
-      "publishedAt": "2026-11-30T06:57:37+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "科技",
-      "region": "全球",
-      "title": "随着SpaceX的宇宙AI数据中心项目\"Starmind\"正式启动,全球宇宙航空和半导体产业生态界正在迅速重组。 因为超越单纯的发射火箭,将最多100万颗卫星送入轨道,构建巨大的宇宙超级计算机的事业 - 매일경제",
-      "summary": "",
-      "why": "",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzMnBTb1EtRTRqOWZRdU0zSGQtcG9xQkhIbzg3UUdfSXEyUzBlRmJJS0M1cUZ3TkQ2RjNRQ1Y1cDU2RC1zUXJwUzJ1VQ?oc=5",
-      "publishedAt": "2026-11-30T06:54:11+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "全球",
-      "region": "全球",
-      "title": "关税与能源通胀难解，辜朝明：美联储加息路径或“更慢但更长” - Sohu",
-      "summary": "",
-      "why": "",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa2lfellYS1ZFNEVQTWpKdTVtdkowdDFlNzVodk1XbWxtRkVHcWk1eHJ4cmJtQXhCU3I1UWNSMFRwTDdXR29ab0ttVGszQXljcVFZeHFzbmhaZFdGSWNIVUpFQlNDaUo5LU83Q1VKRFVlOHhYTHREbGlUSUhTcHZWakdGMmIwMEs1ekJz?oc=5",
-      "publishedAt": "2026-11-30T06:48:10+00:00",
       "freshness": "recent"
     },
     {
@@ -114,36 +290,36 @@
       "freshness": "recent"
     },
     {
-      "theme": "宏观",
-      "region": "中国",
-      "title": "日本央行行长植田和男：我们将通过评估这些调查和数据的结果，来了解我们的政策利率距离中性水平还有多远。 - 新浪网",
+      "theme": "科技",
+      "region": "全球",
+      "title": "获Nvidia支持的Riverlane在完成1亿4000万美元融资后，估值达到12亿美元 - Mezha.net",
       "summary": "",
       "why": "",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01N2JkUVMwcXBQRXFIVXVwQXFhb1Q3dS1NcnlBMmVraG5JaFZoNWp3V2RDRlhTQWZBQ2RlWW0wTzdjSFBRSzNreVQ0M1kyMWc?oc=5",
-      "publishedAt": "2026-11-30T04:51:15+00:00",
+      "source": "Mezha.net",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVZLT3U1bmhFNkkwVW1oNHVpUVp5Zkt3dlhTdk54d3ZTcVVMdXRtWnBFVEVVOC1uR2JIR0ZuSDBCZU1faHhTa25palg1dDQ0bEYxQlNsMmZ6b3g0SjJBbEowRTNhUjhtNWlpT3V0U2VsWE0yRHhCUEFkOHdtcU9ucHdqTUhXV3l6WERBOWFPUmdjSktJSlBiUA?oc=5",
+      "publishedAt": "2026-11-30T04:43:00+00:00",
       "freshness": "recent"
     },
     {
-      "theme": "全球",
+      "theme": "宏观",
+      "region": "中国",
+      "title": "日银行长发表重磅讲话：底层通胀接近2%目标水平，将继续上调政策利率 - 新浪财经",
+      "summary": "",
+      "why": "",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ1pVdU9ZNVVYMGJCMmt6Y2VZNzMtbVIzYVlpaWhRVFNxSTQ3WlpkaHI4T2lkc25xcWZGQUtUeElKekxZZHliNWhFRzRBZW53OU9XZWp0TFMyOFRVQkJhSDBQXzA5b2ROUnpVNDVETVZPQnhYRDdYVDdUZE1tODZXcnJSOFdzcmxC?oc=5",
+      "publishedAt": "2026-11-30T04:26:00+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "大宗商品",
       "region": "全球",
-      "title": "调查：逾八成经济学家预计美联储本周加息 明年3月底前有望再出手！ - 财联社",
+      "title": "【早报】特朗普称取消打击伊朗，原油大跌、黄金上涨；央行定调下半年货币政策 - 财联社",
       "summary": "",
       "why": "",
       "source": "财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PRXFTMjJMVXpldlgzeFVJNXdiMVlrdGJENjdxXzhwQm1HdHFVd2poeEIyekN5a1NpQy1Xb0dFZnRDRjc3MWRrQQ?oc=5",
-      "publishedAt": "2026-11-30T02:37:21+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "宏观",
-      "region": "中国",
-      "title": "中国11月经济活动依然低迷 - 华尔街日报中文网",
-      "summary": "",
-      "why": "",
-      "source": "华尔街日报中文网",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN3RROVVZR3NHYm1zdDVJaktxQ0lLSWV5QjNhVGZmbGxRTUxhdy1HUTh3RUhWMUl0QVlnQ2FyUFhicnpNc2R4REtFcDFKQ1REQXNJNzk5Tkozakg5OE9CWndIVlk5SVpOTEZEbm5VR2J3RzJNRlhNU0xjTDZnN1EtRWxfZzh4MjdYTF9zNjhZRlVzbmw0Y0tKNnE4TnpHZHY0SHVuTGtwYUptajdsemNHTDZxYTJZRVJPdHJqbENSVzN6RTdseHFFMENudEd0bkxYeXJHeg?oc=5",
-      "publishedAt": "2026-11-30T02:21:12+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96ajJZVHozekU5RmNDRlROdmRldk9WUWpjRHllZGVNaWNMTFd4ekdEMU5xaXNBOGw3dUxsQWdhY3JkV0NmY1FxNg?oc=5",
+      "publishedAt": "2026-11-30T03:13:22+00:00",
       "freshness": "recent"
     },
     {
@@ -158,47 +334,14 @@
       "freshness": "recent"
     },
     {
-      "theme": "大宗商品",
-      "region": "全球",
-      "title": "轩锋—黄金探底回升回踩多，原油高位再度回落！ - 新浪财经_金融信息服务商",
-      "summary": "",
-      "why": "",
-      "source": "新浪财经_金融信息服务商",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlpTWGlIenNaX3FvME1SYTVFRHJmUjN6R2pVU1JNc3dMWHZGd3NMTkZHbFB3N3pGY3Y3WlljbXBpWjE5VnV0V2lDX0c5SnFoVXV4azdydHJSVkpUd05KSEVmeXRnckpsSzQ2aEpacXktMnpqM2k5MlNyN0xYRjBYVUhXazJaVkhBbmc?oc=5",
-      "publishedAt": "2026-11-30T02:05:25+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "宏观",
-      "region": "中国",
-      "title": "欧元区国别风险升温，欧央行鹰派表态对冲衰退利空 - 新浪财经",
-      "summary": "",
-      "why": "",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWmxrdkYxNDM3eUlzMm5ybG1vclZkYnhtX2pERlc2aW9kZVk5R3VZZUdudzltWUpUQmVmVXpzOHQyZFlyU05YcmJpbzN5bHhXa1dlcHpuVnloNkt3azl5NWh3SzV1TnN0a3dmYTY4eWVERS1YaTdtcXhQdkhRZkxMbHdHSnQxQ2Yw?oc=5",
-      "publishedAt": "2026-11-30T02:00:00+00:00",
-      "freshness": "recent"
-    },
-    {
       "theme": "全球",
       "region": "全球",
-      "title": "本周非农来袭！最新Kitco News周度黄金调查出炉 华尔街如何看金价走势？ - FX168财经",
+      "title": "本周非农震撼来袭！最新Kitco周度黄金调查出炉 华尔街如何看本周金价走势？ - FX168财经",
       "summary": "",
       "why": "",
       "source": "FX168财经",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QeWpFR1gtS2hwbGZkeHUxemplcklkQnRVWXFKVFhrbEFHclZOZmg1aXJqRUptZDdkczFyLVVhM0NrdDJzU1UzRFZuYi05bHh6TFJ6Uk9HcUZKd3NfOWNIaEE2VGRkaGFzV2FoOA?oc=5",
       "publishedAt": "2026-11-30T01:39:33+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "全球",
-      "region": "全球",
-      "title": "非农强劲叠加鹰派表态 瑞银预计美联储年内加息两次 - 财联社",
-      "summary": "",
-      "why": "",
-      "source": "财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5nVWhydzlXRzhxSDJ3dFNUMlg4b25RVERkcGJiS3Z4NHlRX05ZQWNHOU4yRF9iMGM3ek4xZGtIR0lxREpPNDl6dw?oc=5",
-      "publishedAt": "2026-11-30T01:20:34+00:00",
       "freshness": "recent"
     },
     {
@@ -213,28 +356,6 @@
       "freshness": "recent"
     },
     {
-      "theme": "大宗商品",
-      "region": "全球",
-      "title": "金银油开盘全线拉升！黄金直线涨破3700美元，国际油价拉升 - 21财经",
-      "summary": "",
-      "why": "",
-      "source": "21财经",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFUzTXFDdDBBWm5YbElBc21IQjM1TEZBd2QxandXOHRpUWhZLU5GT0stc3FOYTlPbGVsX1RFRFNMYlpiVUhvTGhuc3hlQkF5TjVFaTdtMWROZDQtNTBtTEVJZkNWUlRCSHRyTUhOSXU5a0RmaEVmYWtkQzh1WWIzMVBYeEhxdjdfRnJVMU1kNA?oc=5",
-      "publishedAt": "2026-11-30T00:26:00+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "大宗商品",
-      "region": "全球",
-      "title": "黄金白银涨，原油跌。 ​ - 手机新浪网",
-      "summary": "",
-      "why": "",
-      "source": "手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JUUVoZ1VrYjlTd0NaRXJ1QzFGODZGQ29xb1V4YUhZUm9iSVVubVVuWmIwWVB6QnlfUWk2U1BrTG5kQmFhbXVkRi16WklXakFxc0U4U2NfdzQyeTFUUFRSbFlBUQ?oc=5",
-      "publishedAt": "2026-11-30T00:24:00+00:00",
-      "freshness": "recent"
-    },
-    {
       "theme": "中国消费",
       "region": "中国",
       "title": "Bioport参加“2026年美国芝加哥自有品牌博览会” - 아시아경제",
@@ -246,36 +367,14 @@
       "freshness": "recent"
     },
     {
-      "theme": "科技",
-      "region": "全球",
-      "title": "先进芯片若流入中国 特朗普经济顾问:将加强出口管制 - KLSE Screener",
-      "summary": "",
-      "why": "",
-      "source": "KLSE Screener",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOcDFwbEVXQk5yVEllXzFzUURoMVEtc1FaaFFwcXh3bGNuUXI4MmU3QW1kTHlrWFBjbHFuLVM4N2Q1QS1CMFZkN2c0cXJXQjBBUE0wRGMyNldaMU5YbzBKalFiZWk4aTZRMW53bU9ocm9YcmRWQnZITnFJVjk2MUYwMV9qWUhGQVlpYVNTLW05NDFUc0xmU1FNNnFCYmh2aG5aM1FYYkVvcXR1b0IwNUhfSXU0OE9XV2RYcWdfdldMZnJuMjByOS1VWHJ1aW5POHBsUFJUT3FVa3VaY3JpRjliVUFnd2VmUEo2U3ZWQ1hCZTdWazhETTFoU0d5YkJnNlZOLVBnZ0xHNHA2ZHVaVjIzaEcxdHNQdGVLWElGNGV0cGJpWnY5SEVHYXJzNTE4RkgzelpvNmo1MDRwOFhxc2FQN0NWMzhfZzhRNEdCU1VXanBNbnRQdVVsamNVelhMdDlsUW42ZW1oeklkSlRnLU9ITGp6bzB3dw?oc=5",
-      "publishedAt": "2026-11-29T23:15:57+00:00",
-      "freshness": "recent"
-    },
-    {
       "theme": "宏观",
       "region": "中国",
-      "title": "中联钢早报-中国人民银行发布《中国金融稳定报告（2026）》 央行下调大额存单认购起点 取消贷款罚息利率上下限 - Sohu",
+      "title": "中联钢早报-中国人民银行发布《中国金融稳定报告（2026）》 央行下调大额存单认购起点 取消贷款罚息利率上下限 - 手机搜狐网",
       "summary": "",
       "why": "",
-      "source": "Sohu",
+      "source": "手机搜狐网",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRUVVR0Z1LXFHLWdQZ2xuQTFtZWt2bVBEZFFJaEJESkt2S2lTWEpRdGhVOXcwN1VzYmExZ1o5NGotWnI2Y3ZpbEo5ZnVlSF9QdFBrck5HUTVJMWNaN2FxbmNMSHdvYmVsSjVOTnNNaWVZRUJSaUdZTVB1aHl6R01UU09HS2Y5YnNsWHpaRg?oc=5",
       "publishedAt": "2026-11-29T22:50:29+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "科技",
-      "region": "全球",
-      "title": "Hyundai AI Factory 获韩国融资批准 - remio",
-      "summary": "",
-      "why": "",
-      "source": "remio",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdmU1S1gxbFk3UzZyUkFIYWVTbFJDVUxDSk5TZVczNGFzb2tvTHFtRThEeXVGSzM1b25Ga3JQbGlpLUVkTFRDcXpmN1Ytd0FMRUY2cFdyWUcwNEVuMFktQXloZFk0SFNTU1g0bVhocWRhVjd2NVhlaFlzWENIc05NRWhEWExyQ1Nj?oc=5",
-      "publishedAt": "2026-11-29T22:38:14+00:00",
       "freshness": "recent"
     },
     {
@@ -287,105 +386,6 @@
       "source": "人民网财经",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ib3YxTEp3NWlBaDh2SmpSUmhvVVZXLWdIX1dFUDM3cjRYWEpkX0RJN0hJa3I5RUlxWXJnc3ZDWTRDQjRyTWJBZ3J5eWJ1SkZteC12Ujd0clM1YUJvbVlqcjNDeWpzN1pMRG8xQUt5bw?oc=5",
       "publishedAt": "2026-11-29T22:16:00+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "科技",
-      "region": "全球",
-      "title": "白宫国家经济委员会主任Hassett：若证实最先进英伟达芯片流入中国，美国将收紧高端半导体出口管制 - 智源社区",
-      "summary": "",
-      "why": "",
-      "source": "智源社区",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QcUZwVWhvWTdCUGVuZkNaZ0VEdFZ4Mk10TmNlMktVS0FUVTN6RHJiMGwwXzRvU2c5ZVhabVNKZlJVTnExN1pUYQ?oc=5",
-      "publishedAt": "2026-11-29T18:52:00+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "大宗商品",
-      "region": "全球",
-      "title": "【早报】美股存储、光通信板块，全线走低；原油上涨、黄金收跌；一批A股公司业绩预喜 - 财联社",
-      "summary": "",
-      "why": "",
-      "source": "财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqTFFJSDNZUUo5SFl1RlpSZWdHTlhXNDJVZGJUbDloZXc5XzFlWXdQT3l6Wlh0RkstODQ1RkYwcEFEM0NINEFZOA?oc=5",
-      "publishedAt": "2026-11-29T17:45:36+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "大宗商品",
-      "region": "全球",
-      "title": "【早报】“美国茅台”，创历史新高；黄金、白银、原油齐涨；“易中天”发布重要公告；多只科技龙头股，计划回购股份 - 财联社",
-      "summary": "",
-      "why": "",
-      "source": "财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LRjJFUUpMUkhHSnlLbHdSdnpTcmUzd0dicEtMdDk0ZWNMc1FJb1ViRk42dV83Tk5GRS13MXdZMGtSNm5Sa0JCMw?oc=5",
-      "publishedAt": "2026-11-29T13:19:53+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "全球",
-      "region": "全球",
-      "title": "加息几成定局，美股悬念才刚开始：是重演2022，还是复制1997？-市场参考 - 金十数据",
-      "summary": "",
-      "why": "",
-      "source": "金十数据",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VNGppdmR6MzB1Sm1WbGkwY1BpVDctQnNDMUdFdWpoblBLd2YtaVJBV0lPTEw2TE1mZ2k1N2d5a3NNa2lacHF3TUlXbEtYdzQ?oc=5",
-      "publishedAt": "2026-11-29T13:17:49+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "全球",
-      "region": "全球",
-      "title": "美国8月非农今晚揭晓，真正能动摇9月加息预期的是什么？-市场参考 - 金十数据",
-      "summary": "",
-      "why": "",
-      "source": "金十数据",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRdjZsNjhLaWVMUk5oQVI0dTNqYkR3a2JQS3V5ZGdub1B5akp2YU1SVlc1OEF6M251SlVmRmFPVDdVSlhrV1hhQ3QybzdIX0U?oc=5",
-      "publishedAt": "2026-11-29T13:15:35+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "宏观",
-      "region": "中国",
-      "title": "A股，重要调整！证监会发声，央行发布重要报告！美联储加息动态，多个经济数据来袭！影响一周市场的十大消息 - 证券之星",
-      "summary": "",
-      "why": "",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fUEJqaVAwQ0NpbDRBN2xUWkZhekduNGUzaEZMQXRZaHdtcnlNOGEtU0pSZTFmcmFYTm5Hc2czdDdiNlVsLTdUSUo4R3A5UVdseHo4aVBMT0FVZW1udHlMQkZ3?oc=5",
-      "publishedAt": "2026-11-29T12:41:33+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "中国消费",
-      "region": "中国",
-      "title": "批发和零售贸易行业研究：冰雪季需求升温，酒店RevPAR涨幅扩大 - 证券之星",
-      "summary": "",
-      "why": "",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE53d20yQTI3LUlvelNoSTdsZVdpS3hBNVhFSWg4dUc5T01TamxqYWcyWnVxeF8xZ21lckNhNjZINnZweEprbTR0QVRvVE5zLUZmSjE1OVNXMVB1U1VBVlJoM0ZR?oc=5",
-      "publishedAt": "2026-11-29T10:18:00+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "科技",
-      "region": "全球",
-      "title": "具身智能，机器人，AI服务器，半导体设备，算力，物理AI......本周投研复盘丨公告臻选 - 新浪财经",
-      "summary": "",
-      "why": "",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DbVFQRnowWTRSQUZtMGMyb3lHOXc0UFFpdXhZR2VpVnh6akMyNXJjZGhCSHAzY3dQQUgyUjVrWEZ4OHpCdGVWQmV6eFI4MS02STFxQV9CVWZqQ2JUUDhUczlZNlU5aDNhNVRzTWUxbG54V2d1?oc=5",
-      "publishedAt": "2026-11-29T09:30:22+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "科技",
-      "region": "全球",
-      "title": "英伟达冲向6万亿美元！股价创纪录，估值却接近十年最低-市场参考 - 金十数据",
-      "summary": "",
-      "why": "",
-      "source": "金十数据",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Oa1pDaG5ic1Z4T2tHanBqcUUtMC1SS2JnWEUyeDdhUWg4ampMc2dNRGFTcTBpME1td0RwTVVGeE5zcWVCWUxrZWxuNnp2eFU?oc=5",
-      "publishedAt": "2026-11-29T08:45:16+00:00",
       "freshness": "recent"
     }
   ],
