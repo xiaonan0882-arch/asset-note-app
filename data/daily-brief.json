@@ -1,8 +1,173 @@
 {
-  "asOf": "2027-01-02T06:04:34.471337+00:00",
+  "asOf": "2027-01-02T15:18:13.035824+00:00",
   "title": "每日市场研究",
   "freshnessRule": "仅展示最近36小时的新闻；来源及发布时间以原文为准。",
   "items": [
+    {
+      "theme": "大宗商品",
+      "region": "全球",
+      "title": "国际油价暗盘狂飙11%，布油逼近99美元；黄金、白银暗盘短线下跌；全球主要加密货币全线大跌，比特币一度跌破4.7万美元，超11万人爆仓 - 凤凰网",
+      "summary": "",
+      "why": "",
+      "source": "凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Bbnd2NjM4TFdvNk9BZmg5Z19ldE9YaTg2dmNwYTV1Vkg1cmoydFhwQWZmZjM5TWhDbkpNOVBTZGZmRnZ1SFBKQ3ZGRVg?oc=5",
+      "publishedAt": "2027-01-02T11:43:56+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "科技",
+      "region": "全球",
+      "title": "阿斯麦CEO深度访谈：中国在EUV光刻机上落后10到15年，这几乎相当于永恒 - 搜狐网",
+      "summary": "",
+      "why": "",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0cm9nOWJYT295Q3ExaXhwVkcwU1lZY2x4Y2xEUGFtR09CeEx6MnRyYmwxSHk5aHA2VXZLN0FWakxBc0UwUlJhdWVRWmhTbDM3MDJj?oc=5",
+      "publishedAt": "2027-01-02T11:20:51+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "大宗商品",
+      "region": "全球",
+      "title": "LOF退市新规即将落地，国投白银LOF等34只产品将逐步告别场内交易 - 21财经",
+      "summary": "",
+      "why": "",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNajdKUUJFSTlPQkVqdlFMVnlwbk5CS1BObkx1QmhCRmtaekhKSmZJQVItTHFCT0xia3duaEVwTmgyVGZ1U3NPSUw2eDRPNDVRTFFiWXcwdkt2NWRPXzhNUXJUZEV5ZGgwMDZyLXdtVVc1d2FYMlQtTW1iWG5zVVRrYTgwTlN3TGtVMGVXSg?oc=5",
+      "publishedAt": "2027-01-02T11:07:00+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "全球",
+      "region": "全球",
+      "title": "黄金比特币避险光环退烧 美元安全地位再受关注 - KLSE Screener",
+      "summary": "",
+      "why": "",
+      "source": "KLSE Screener",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQcVdxZFNRZWZxQVBBOVh2XzFpYW9sakZ4R1Zvb0VWVXBvUVFfOWRkSldZSWkwRS1PcURHZXZ6WlBmLUN0SVh0Q1lURDZOQ2NIX0lDTEduYXEwU0tBVkt5U3pXNXhTc1d2SHJVYVNMWnZyVUkwSVJIT3BPWktXUm1JSmFhc3lVM0UyMzVPdzBySEdoeGJtQmVXTFo4RVhxUUd5cElvOHhNWkRfd25QRFZLTlE4UHUyQ0hjMUxjeGJiVWZKZHJncTRqTTV3WXh2T3otcjBQMzU0QkdLU0luMlpiYlViNkwtUUVjNl9GcEVPNTlhMzJybE1XWDFNUHBuRDRVSk5TZTUyN3Z4Vm1xTDRlV0lvWjF0MjUzWG14eE4zQUVSVkpmVURkbnVrbGt5NkpPMWx1cVVxc3hkcjRZcWFqMEI0X0xNLWJXa0FrYXd3czRLQ0I5QXk0NEVnNG4?oc=5",
+      "publishedAt": "2027-01-02T10:59:19+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "中国消费",
+      "region": "中国",
+      "title": "康师傅发布2026年中期业绩报告：饮品是第一大收入来源 包装水、果汁营收同比下滑 - 搜狐网",
+      "summary": "",
+      "why": "",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lSDBudlpyTVNLWmlvZHlCakVNbUVMZG5BN0tPOEVxMUZUUmM4cHRoWlhGS29za0V3Rk9VSUZNcUZGR3B3UlpGa3hTZkttVjFxU0xF?oc=5",
+      "publishedAt": "2027-01-02T10:46:06+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "宏观",
+      "region": "中国",
+      "title": "央行回应 Solana 上海活动：已叫停并开展调查 - 搜狐网",
+      "summary": "",
+      "why": "",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96RnBGeldkMW5KTE9PQlJBWWRUSjFkN2VSSG11VmppNGtSV2lQYzVmTVhJcUthamp4bjJMR0JqMkpGem9fcGg3VkpxSlVBVUFmOE5F?oc=5",
+      "publishedAt": "2027-01-02T10:23:16+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "大宗商品",
+      "region": "全球",
+      "title": "美以对伊朗发动空袭后，Hyperliquid平台石油挂钩加密期货大幅飙升 提供者 Investing.com - 英为财情 Investing.com",
+      "summary": "",
+      "why": "",
+      "source": "英为财情 Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iSzN4aWpoREpjTXdxandzUTZ6a25QN3RpV3dyXzRCcnpzdThhQTN4Nm40TEVaUGY3bnpfVFBNak01OG5PTkxyM3U0aEpVUWhyR09NWUFva1Z0YzNicFN4RlE4Wk5QQy1FbE1uR0Nabw?oc=5",
+      "publishedAt": "2027-01-02T10:16:00+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "科技",
+      "region": "全球",
+      "title": "黄乐背后是家族间谍团？…“介入对华供应75亿美元的英伟达芯片” - 朝鮮日報中文版",
+      "summary": "",
+      "why": "",
+      "source": "朝鮮日報中文版",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb05TQi1hQmtkY2RfRU11azM3emZRTFlhQmJyM191U2VCT3pXRWJiZDdWZkx4LVRBamR6ekxvRFZGb2RldV9McnFGaGtrYXB4dlNQUnlzcjZubEVHZ1JOS0Jzdk9EYnZLUElmdjFfN182V1RHZ0xSdGRpbkFOWlMyUUo0S0xad1Y2QnR2alFR?oc=5",
+      "publishedAt": "2027-01-02T09:57:32+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "科技",
+      "region": "全球",
+      "title": "美出口管制下英伟达芯片在中国黑市价格翻倍 - 朝鮮日報中文版",
+      "summary": "",
+      "why": "",
+      "source": "朝鮮日報中文版",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2RYN2k0R3RLZ190OENtQnlOcVp3cWEtdkNWZzNqNXhKUGNsMUdqaGU5WkJvYVRLUzBCYUhzSndTa1kzZGt6UDBTMmF6RnZHYUw0OWl6VVdsTGZkcTN5SUEwNC1LSTl2Y2FsMHZDVnVOT2oxNjZyM3dLbURfUjJVVFQ2X3RHTi1ZN05PSEdHbkgtVW9IWHBj?oc=5",
+      "publishedAt": "2027-01-02T09:41:45+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "全球",
+      "region": "全球",
+      "title": "避险情绪升温，加密货币市场将继续上涨 - PANews",
+      "summary": "",
+      "why": "",
+      "source": "PANews",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zM0FZSDVSemJaNzM4QXFzVElzMHJ2VUd6SDFFSFBSOE1YQWZNVjhJZHlNenlqSTRidGRjS2RUQndtaDJ6aFZmTmoxcVBlZzR1Zko4MHcyOTlRU0xFRklv?oc=5",
+      "publishedAt": "2027-01-02T09:34:26+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "全球",
+      "region": "全球",
+      "title": "上调25个基点！美联储要加息：美元这次让全球买单的方式已经变了 - 搜狐网",
+      "summary": "",
+      "why": "",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpUkF0RkxkSmFnUzhpbFE1R1JPbUJWUjM2M0dTQjFNUjhyalAyUXlDQWdmWTJGeFMwSnpIRDJsZlFaakNZT0NxWWQzTnlaMkNwUHZJ?oc=5",
+      "publishedAt": "2027-01-02T08:03:57+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "科技",
+      "region": "全球",
+      "title": "免费AI超分方案登陆三家GPU平台 - www.itsdw.cn",
+      "summary": "",
+      "why": "",
+      "source": "www.itsdw.cn",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvUUdXQS1QUHc5UDdjczR5TUNxeUxqYVhpRy1pYldiVWFJVm45aDY0QlJBbFhuUnpQSEk5eFM0WGhBTF83WlZtZGN1Y1M?oc=5",
+      "publishedAt": "2027-01-02T07:40:57+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "科技",
+      "region": "全球",
+      "title": "中国国内AI半导体市场大混乱 - 朝鮮日報中文版",
+      "summary": "",
+      "why": "",
+      "source": "朝鮮日報中文版",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1BtVVF0c0tLa01ENk5kMFlJY3oyMWx4Sks0VU5Fb3pQdU45b3VGOGlVWDNtT19QQWJrZ2lKdHVZSTdZYjQ2LW13ZFRHODNQTHpNWmFCVnhwUDdCZUY0Mmsya3RPaVBtZUt2NGpMUS0yNVpfcXREaG9SS001THVPWm5CbHZKWHY1ME5aMVpzTEYxUQ?oc=5",
+      "publishedAt": "2027-01-02T07:34:52+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "全球",
+      "region": "全球",
+      "title": "油价上涨重新搅动市场，美联储上半年要加息三次？-市场参考 - 金十数据",
+      "summary": "",
+      "why": "",
+      "source": "金十数据",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WbVRhYVctbFBXaFZ5VEpzWUR4bkVGM3pWS2JiWFpKaFIyaEllM0RTVDZGNjR5enc0WXBtM3pRblJlTDhCejNiRzRxdU5LYWs?oc=5",
+      "publishedAt": "2027-01-02T06:21:29+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "宏观",
+      "region": "中国",
+      "title": "央行数字货币的崛起：DC/EP正在领跑全球 - PANews",
+      "summary": "",
+      "why": "",
+      "source": "PANews",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5makNhRE56NGtJQW9QT3lJNVhESGpONFBHWTlYNUx4SDRoczRXSTN3YVJaSEtVVUhGWmtYZm9QVkd2NTdDQk9fSU1neURuWldyM0NtXzFxU0JKVkk?oc=5",
+      "publishedAt": "2027-01-02T06:09:37+00:00",
+      "freshness": "recent"
+    },
     {
       "theme": "科技",
       "region": "全球",
@@ -48,25 +213,14 @@
       "freshness": "recent"
     },
     {
-      "theme": "大宗商品",
-      "region": "全球",
-      "title": "美民主党方面威胁以切断经费来反制战争 - 新浪网",
+      "theme": "宏观",
+      "region": "中国",
+      "title": "网络攻击频发 亚洲金融业重启人工审核 - DW.com",
       "summary": "",
       "why": "",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16c1FfcndYWHZGOThDNkJHRGpsY3FyQ3dtU2pXUTJOem5FSTExVXRNR2lQbzRsbXdRcGhZSlVaQmtSYVNxUlRYM2RHYw?oc=5",
-      "publishedAt": "2027-01-02T01:37:34+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "全球",
-      "region": "全球",
-      "title": "2027年市场最怕的不是已知风险，而是这些尚未定价的“黑天鹅”-市场参考 - 金十数据",
-      "summary": "",
-      "why": "",
-      "source": "金十数据",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EX3Z1MUNHODNWLXBuYmktWWQwNVpYN3M5UGVJQkZUb2xqaDFTc3ZVUFc4Tmxya08xcUY2Tk9maENMMmE5ZU50cVRKMUszN2M?oc=5",
-      "publishedAt": "2027-01-02T01:27:13+00:00",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUnpNR2laSUNfZUlRd05OS09SNFBxOFUtTjhhN1pYZ1pKMGsxUDNzUGk5VmN5OEdxdHJLWTlsLXlITy10ek5mX1V2NzJjbDhoYlRXMUM2ci1zczAwSnhNRWlQUDMwbnRDR1YyNlFFOVU0OE9za21oWEpFVnQzSE4wSVFFTnlObHo1bkdsVUJyWklNQ0tVSUZ4UW9CMkJQQ1djelg2aUlLX3M3QkF0bnIyRG1FNEo0aC1NTGpPeW56RE9fUUpJRVBnMnp2dWYzcXNHN3ZJeEFDMDdlNFR4X3lRSGRuZlbSAeQBQVVfeXFMUHRoN2Y5QWNpdEdWR3V1UE1McjVQT3NoQzRhOWVGYmlQTWZMa3cyNmUxeFBLYXV4RFMxWWZwRWkwTUc3UFBIN19kTkZhODlyQmZQc3ZDUVBZcXppY1gtaHRLdWNqTF83V0VlQ0V5QXJMTWR1MDNOdnRhRWpLdzBlbS1kNklncXNhbHlFWlhFZnZEOUg2OTVWU0hTNFBRdkdxd01qQUhzdnpIZV9aOW5HalRKOVV5NGhkbHh1eGJDdUdBODBsUWl4Wk1CQ1I0aEhIQkhGSndVMmNISTFLNHF0cjFNY3Na?oc=5",
+      "publishedAt": "2027-01-02T01:42:33+00:00",
       "freshness": "recent"
     },
     {
@@ -81,6 +235,39 @@
       "freshness": "recent"
     },
     {
+      "theme": "大宗商品",
+      "region": "全球",
+      "title": "金价周二大涨后如何走？黄金、白银与原油技术分析 - FX168财经",
+      "summary": "",
+      "why": "",
+      "source": "FX168财经",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sc0ZOVnRxNEhFRlB6bVNHZlZwNENGa0pzYnplZGtZbGR3dXpaYlp0aU1IcVpuZkZYREg2NUdnTndJdEtWeDdSQzJYaHhjd1EyVmFMWk1PNy1GWlBWdGRuU0M3QnBWSUh0dk1lOQ?oc=5",
+      "publishedAt": "2027-01-02T01:10:00+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "全球",
+      "region": "全球",
+      "title": "美国三大经济数据“炸裂”！通胀升至3.8%、GDP增长4.3% 美联储12月加息几成定局 - FX168财经",
+      "summary": "",
+      "why": "",
+      "source": "FX168财经",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT0xxX29Ea0NTbmJiREhTRGdETVNNOWRDM3RHX2pqdDQxcXgtMk5jU09idjRDZDZlYjBSMXUteFBUbFBvT2Y1czNUZmIxcWtoUE5NUjRUNW9FYi1ncDdBRmhCNUp5MW9EZHV3RWlnSWNjMTVRUTFQWkhzc2VhMUdCdVJUczR5aFpj?oc=5",
+      "publishedAt": "2027-01-02T01:08:47+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "宏观",
+      "region": "中国",
+      "title": "2027年仍需做好过“苦日子”的准备，但大家也不用太悲观！ - 风闻",
+      "summary": "",
+      "why": "",
+      "source": "风闻",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YbWlsTktPZWw5Z002N3dkM2tPaHNLNXNmWndNelBhNlpicHRSTjF5MFBlcFRGTXpwc3g5TGI1NjRhdXRiSEI5OEM3OGItYlFsZ0prNHRnYl9ZQ0U?oc=5",
+      "publishedAt": "2027-01-02T00:59:03+00:00",
+      "freshness": "recent"
+    },
+    {
       "theme": "宏观",
       "region": "中国",
       "title": "伍慧萍：欧洲的战略自主，是以一己之力“单挑”中俄美？ - 观察者网",
@@ -89,6 +276,17 @@
       "source": "观察者网",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nWkpuOFluYkxua2VFNTJ4VnlCbzlhTk1BUmk5NjRnYU5YNUR5ek9vazBtWW5nbTNhbURZVUpqVVh5dmlKZnVQRVNpMXVmYUlLUmlFbjZlZXZkT0hJZU9kZVJQT1kyVHc?oc=5",
       "publishedAt": "2027-01-02T00:33:00+00:00",
+      "freshness": "recent"
+    },
+    {
+      "theme": "全球",
+      "region": "全球",
+      "title": "股市“吹哨人”突然发声！预计2027年AI芯片融资将暴增135% 美联储加息三次 - 证券之星",
+      "summary": "",
+      "why": "",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSQmxTQmd4a2RnWmdIMkxsbWFFajBEWmkwa2NydGVVRllfT2N3LVZBTHpOS3BBYWlncXNNNElENk9pbFRXNGNxTnFEeVVtMFVNdTBEeTd0cm13dDNKVFlTQWl3?oc=5",
+      "publishedAt": "2027-01-02T00:07:37+00:00",
       "freshness": "recent"
     },
     {
@@ -116,28 +314,6 @@
     {
       "theme": "科技",
       "region": "全球",
-      "title": "台湾，推进扩大对大陆半导体出口管制…涵盖芯片、材料、设备 - 朝鮮日報中文版",
-      "summary": "",
-      "why": "",
-      "source": "朝鮮日報中文版",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRW5Rd3lnQWZKMHBvMllIV3FxNGJlZVExcnl5ZExySVdvQ1V1LUUxMk1zU3ljWFFSMUNHVnBwdmo1TnhHcWtXOE9lSTFvWTlzNmp5c1JsMlNYVXRlWTg0WTZUZVVLZDFjN3E2SGdyb2pmSkRRSnE4TlpYLW0xb2ctbXo0cmpKUTdHaHJEb195MkVrUlV1RjRYWUZLVDRhVmJq?oc=5",
-      "publishedAt": "2027-01-01T21:54:11+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "科技",
-      "region": "全球",
-      "title": "英伟达员工平均年薪189万元！黄仁勋喊话全球老板：必须给员工加薪 - 搜狐网",
-      "summary": "",
-      "why": "",
-      "source": "搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qUkpNQ1p6ZDNMMGlMMDVEUllWNmNlTVFOdl9sUmpEdm9lZElZQzhwVXF5Njg5SEtwaGk2SmN0TkNIRDdnNExKSi1Gd2F0RnZBaTc0?oc=5",
-      "publishedAt": "2027-01-01T21:27:34+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "科技",
-      "region": "全球",
       "title": "芯片股单日蒸发5000亿美元背后：美国AI产业遭遇政治、产业与资本三重拉扯 - 搜狐网",
       "summary": "",
       "why": "",
@@ -149,34 +325,23 @@
     {
       "theme": "全球",
       "region": "全球",
-      "title": "中国蓝观察丨美联储加息已趋于必然 会对A股造成什么影响？ - 搜狐网",
+      "title": "高盛展望2027年：AI投资持续扩张 1月再加息25基点后见顶 11月迎首次降息 - 东方财富",
       "summary": "",
       "why": "",
-      "source": "搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TMDc2aG9UbDlKSFR0amhROEhuZnlxeThOYnVUWDJCOVhqVXM3SXRSZy1NVXRlMk8tSEsyUTJfSHBRbVZzX2hYSUlzNU5kQ1R0aGpv?oc=5",
-      "publishedAt": "2027-01-01T19:12:43+00:00",
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LcHdlWHN4YlNaVEFsbm5ZbDNBWEhIcHNqVXFWNDdOQkk4RDZFdUtMYnFsZ3BOeUxQQjlzY3NPbGVaOTBtM0V6dUdIRUFqdndNMjNvQV82N2N3WVdBeVhjSA?oc=5",
+      "publishedAt": "2027-01-01T19:33:06+00:00",
       "freshness": "recent"
     },
     {
       "theme": "大宗商品",
       "region": "全球",
-      "title": "轩锋—黄金依旧看探底回升，原油高空节奏不变！ - 搜狐网",
+      "title": "美元原油年线收阳 铜锌年线上涨 铝铅锡镍年线下挫 沪银年线跌逾43%【隔夜行情】 - 上海有色金属网",
       "summary": "",
       "why": "",
-      "source": "搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94Wk1uQVJ3dTlkenNaX0U5Z2V4RXNqamJYWDZvZjVFWl9fMjhkMGRab0dKTVhlT2ItS0dodWFrUEdrR1NmRGFXMXNmMFVaRzdsVVE0?oc=5",
-      "publishedAt": "2027-01-01T19:03:41+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "大宗商品",
-      "region": "全球",
-      "title": "黄金小幅回落，美国CPI数据前多空谨慎博弈 - 搜狐网",
-      "summary": "",
-      "why": "",
-      "source": "搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WTFNkYmFjMjJQWEVTVm1YT1N5ZTRlakNYNHlSckFOa3ZjWXRBQ1MzMUJybnh0bmU5dGMzSEhnT0hucDBqeF9HaEZId250SUNHRkZj?oc=5",
-      "publishedAt": "2027-01-01T16:53:54+00:00",
+      "source": "上海有色金属网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sUGZuZEVBWlBBb3JVcUJBLUFTZlZoeWdMT0g0ajM5blRrRHc0akFydDNUbGNIemxwRW5POVVweHdEVmoyVkt3RW1vMlBMT3RQSk85UmNTRS1aQy1lanFXdmRGWWNSVE5WU0Z4SV9vUVZxZw?oc=5",
+      "publishedAt": "2027-01-01T19:00:00+00:00",
       "freshness": "recent"
     },
     {
@@ -199,160 +364,6 @@
       "source": "南方财经",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vVUNMWnZBUjBpQkdabkVsNHZxcE1jMW1IdktNUWowdEVNSW5ZY09EcHJ5VWNaTjlEZVBaWWVQUnVTM2RNQU44b1NkMC1COW9SNWtVSG9DbXZZcmhBS2JQQjMzdnR0cFk?oc=5",
       "publishedAt": "2027-01-01T15:29:39+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "全球",
-      "region": "全球",
-      "title": "油价上涨重新搅动市场，美联储上半年要加息三次？-市场参考 - 金十数据",
-      "summary": "",
-      "why": "",
-      "source": "金十数据",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WbVRhYVctbFBXaFZ5VEpzWUR4bkVGM3pWS2JiWFpKaFIyaEllM0RTVDZGNjR5enc0WXBtM3pRblJlTDhCejNiRzRxdU5LYWs?oc=5",
-      "publishedAt": "2027-01-01T15:03:11+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "宏观",
-      "region": "中国",
-      "title": "两大汇丰首席研判！2027年全球与中国经济展望来了 - 证券之星",
-      "summary": "",
-      "why": "",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ybnVuMzl2NjJMSDlRMDB4V3lZMHJBOVJpaGtkMEk3cEQ5QU5tNjMxMFFIdHg0YTFRaXJlQ3Fma2toOTJwOFNpOE5wXzhmWHR6NktqVkh1eTRUVC1uOHlZRA?oc=5",
-      "publishedAt": "2027-01-01T14:16:32+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "全球",
-      "region": "全球",
-      "title": "哈塞特：特朗普相信沃什能“驾驭美联储内部各方”，2027年美国经济有望延续近3%增长-yeeyi - yeeyi",
-      "summary": "",
-      "why": "",
-      "source": "yeeyi",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CblJQTHRlWVdwRTctUTZPNVJxV0MyRzZSaHdVeE9keE5mcEE5dmFsOWRkaVNTN0tMN19laS1wSm9vel94OWFJWDRMNU00eW4wWG5OZHRR?oc=5",
-      "publishedAt": "2027-01-01T13:41:20+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "科技",
-      "region": "全球",
-      "title": "英伟达暴跌 东方港湾风控被质疑 但斌回应 - 东方财富",
-      "summary": "",
-      "why": "",
-      "source": "东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Oc2xOZjdONkJJTG9ESWlpS1hJYnpuWjdLRUVMcnctR3BqU1dIN21pWTB5TjM4QkNxZjhUUkFzTS12dFRkbFVKQV8wbEFUaGE0QWRtTE1mWklRWHBwc3ZIdWZWOA?oc=5",
-      "publishedAt": "2027-01-01T13:10:01+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "全球",
-      "region": "全球",
-      "title": "美伊冲突、AI网络攻击与中美科技博弈构成2027年美股三大风险，美联储降息空间或受限 - AASTOCKS.com",
-      "summary": "",
-      "why": "",
-      "source": "AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObjBCRUtpTFhNeUZ6S3FXbklYaTVjMXZHekdJZmNZWl9SRWdRODNDQzlGRjRpck8wRnB3T0x2ZmpTeHZSbUxXel9UOW9zTExFRUVZODNCb1EwVTRTQWU2WEFmOTU2Z1FiUEY5d18yWExWcFZRTExTNHRNbFZiNnlDd0xUeUxDdGs?oc=5",
-      "publishedAt": "2027-01-01T13:04:00+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "宏观",
-      "region": "中国",
-      "title": "网络攻击频发 亚洲金融业重启人工审核 - DW.com",
-      "summary": "",
-      "why": "",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUnpNR2laSUNfZUlRd05OS09SNFBxOFUtTjhhN1pYZ1pKMGsxUDNzUGk5VmN5OEdxdHJLWTlsLXlITy10ek5mX1V2NzJjbDhoYlRXMUM2ci1zczAwSnhNRWlQUDMwbnRDR1YyNlFFOVU0OE9za21oWEpFVnQzSE4wSVFFTnlObHo1bkdsVUJyWklNQ0tVSUZ4UW9CMkJQQ1djelg2aUlLX3M3QkF0bnIyRG1FNEo0aC1NTGpPeW56RE9fUUpJRVBnMnp2dWYzcXNHN3ZJeEFDMDdlNFR4X3lRSGRuZlbSAeQBQVVfeXFMUHRoN2Y5QWNpdEdWR3V1UE1McjVQT3NoQzRhOWVGYmlQTWZMa3cyNmUxeFBLYXV4RFMxWWZwRWkwTUc3UFBIN19kTkZhODlyQmZQc3ZDUVBZcXppY1gtaHRLdWNqTF83V0VlQ0V5QXJMTWR1MDNOdnRhRWpLdzBlbS1kNklncXNhbHlFWlhFZnZEOUg2OTVWU0hTNFBRdkdxd01qQUhzdnpIZV9aOW5HalRKOVV5NGhkbHh1eGJDdUdBODBsUWl4Wk1CQ1I0aEhIQkhGSndVMmNISTFLNHF0cjFNY3Na?oc=5",
-      "publishedAt": "2027-01-01T12:35:05+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "科技",
-      "region": "全球",
-      "title": "白线日报｜韩国半导体出口增长 258.5%，NVIDIA 据报拟投资 68 亿美元支持三星电机扩产 - 吴说",
-      "summary": "",
-      "why": "",
-      "source": "吴说",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaDVzVWVtV19YdUg5clhQdlg3djN1bi14ei0xTGlQWW1nNU9KT1ZjemNtU0JEeXpLN0FDTVFxQUhVdmtBVk1FMzJ2cVk0cThYb0xJZVBRNkdvVmN2UDk5N0dfOGNETkw1b2o2bEJ2dEw1Rk1LSVE2OVhaQy13TEVWcDZzRHBIR3czU1VpMUVzRktNTzktY0N5RXpqUFBDempxV0psWHNERkMxdmM1eFJmUGVCQ2pDeWM2UFpvbTBFamNKQkU?oc=5",
-      "publishedAt": "2027-01-01T11:50:00+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "全球",
-      "region": "全球",
-      "title": "2027年美元可能迎来大行情？美联储两次加息预期，正在改变全球市场的定价逻辑_外汇动态报道 - 汇通财经",
-      "summary": "",
-      "why": "",
-      "source": "汇通财经",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vR3JFUjJDTnk3MXRJb0RIS0JHdi1UN25lNlItYUVTME5lYlJBRFk3QmFGQ1ZkTGEzLVYwNmpfUW5lcGJkV2xlTGs1N1Y2YUxJb1phYmxYUFhMZw?oc=5",
-      "publishedAt": "2027-01-01T11:47:01+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "大宗商品",
-      "region": "全球",
-      "title": "涨！涨！涨！集体上涨 - 凤凰网",
-      "summary": "",
-      "why": "",
-      "source": "凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE10c0lBdGMxc1hMWXRkMDlGWjE2OVZKTkx6THFIcjVBRVlrblBzR3dfcjlwTDhjZ1JpWmhmemlGZGtXQmtWVU5zaldvWHc?oc=5",
-      "publishedAt": "2027-01-01T10:08:00+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "宏观",
-      "region": "中国",
-      "title": "牛市终结？黄金，创13年来最大跌幅 - 21财经",
-      "summary": "",
-      "why": "",
-      "source": "21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0x3M1htMG15eldOS1daaWNZd0Z1UGtJUjY4YnNpRnJpbVg1SVR2Y3htclU5NklBZWxMSGNuMjJMSTVfYnRJdVZuUzUtbU4wcDJaR2x2Z0tsbmtJSVk4bmQyakVmRlFMUTQ3UHdHSVl0bXd3Qk1YREMxNXFZVnpKVlFYeVJsWV9zMmdoSw?oc=5",
-      "publishedAt": "2027-01-01T09:47:00+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "大宗商品",
-      "region": "全球",
-      "title": "结束连跌！金饰克价，集体上涨 - 凤凰网",
-      "summary": "",
-      "why": "",
-      "source": "凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OWGpZci1iTTd2Mkh4OUJCOTVocm90VlAzR1RPQWEtNlQ3aDZTTDRXeFl1cUZlM1BtUmNxbWQyMjFDa1VScXNDWHhWX3M?oc=5",
-      "publishedAt": "2027-01-01T09:25:00+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "宏观",
-      "region": "中国",
-      "title": "利好来了！芯片，大消息 - 凤凰网财经",
-      "summary": "",
-      "why": "",
-      "source": "凤凰网财经",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vM0lvQkdOTTNTRk9tSkJCc0F1SWt2ZG1fbUs1WndHbFBMdDkxdDAwd2FxbDU5b01nZHZwNkhMQ1JRYTFOWHdNRkVVc0RXT1pr?oc=5",
-      "publishedAt": "2027-01-01T08:53:34+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "科技",
-      "region": "全球",
-      "title": "中国国内AI半导体市场大混乱 - 朝鮮日報中文版",
-      "summary": "",
-      "why": "",
-      "source": "朝鮮日報中文版",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRUhSTUxCTk5JN19kQUxUVTVQY3ktaGF6dmFrSS1kb19rVnpfNVBfRjB1SGs2eG5lYWZiX2dtMXBDY3ZGNTFDWnhaUXd0aU96LUxjSUhQNzF5eGQtY2k1czdKbGNSZnBDd0g2amVDckRTUG1HeFNQX0RFTWh6ZlJwU1pFOXdJZjkzU1V2dlpB?oc=5",
-      "publishedAt": "2027-01-01T06:34:38+00:00",
-      "freshness": "recent"
-    },
-    {
-      "theme": "全球",
-      "region": "全球",
-      "title": "押注“AI交易”买美元，逃离AI泡沫也买美元！美元指数创下11年来最强年度表现_滚动新闻_财经 - 证券之星",
-      "summary": "",
-      "why": "",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMUkl0Wnp0R3FacEZibE0tb3NwNk9tUnRSWnNkb0xmZGVFeEVYMU9QXzM1Qjh3ejVjN3R4TTN5VldzTlltbExwYXMwQmpfOEFaVlcxQXlUVnBQNXo5RDc2dg?oc=5",
-      "publishedAt": "2027-01-01T06:25:49+00:00",
       "freshness": "recent"
     }
   ],
